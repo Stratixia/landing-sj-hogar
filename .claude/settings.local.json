@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sjexpertos.com.ar)",
+      "WebFetch(domain:github.com)",
+      "Bash(npm install *)",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" install -g uipro-cli)",
+      "Bash(\"/c/Users/jsaavedra/AppData/Roaming/npm/uipro.cmd\" init *)",
+      "Bash(cmd.exe /c \"\\\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\\\" \\\\\"C:\\\\\\\\Users\\\\\\\\jsaavedra\\\\\\\\AppData\\\\\\\\Roaming\\\\\\\\npm\\\\\\\\node_modules\\\\\\\\uipro-cli\\\\\\\\dist\\\\\\\\index.js\\\\\" init --ai claude\")",
+      "Bash(cmd.exe /c \"\\\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\\\" \\\\\"C:\\\\\\\\Users\\\\\\\\jsaavedra\\\\\\\\AppData\\\\\\\\Roaming\\\\\\\\npm\\\\\\\\node_modules\\\\\\\\uipro-cli\\\\\\\\dist\\\\\\\\index.js\\\\\" --help\")",
+      "Bash(cmd.exe /c \"set PATH=C:\\\\Program Files\\\\nodejs;%PATH% && uipro init --ai claude 2>&1\")",
+      "Bash(powershell.exe -Command \"Set-Location 'C:\\\\Users\\\\jsaavedra\\\\Downloads\\\\claude\\\\landing-sj-hogar'; & 'C:\\\\Program Files\\\\nodejs\\\\node.exe' 'C:\\\\Users\\\\jsaavedra\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\uipro-cli\\\\dist\\\\index.js' init --ai claude --offline 2>&1\")",
+      "Bash(python3 \".claude/skills/ui-ux-pro-max/scripts/search.py\" \"home cleaning service tapizado alfombra familiar trust professional\" --design-system -p \"SJ Expertos Hogar\" -f markdown)",
+      "Bash(powershell.exe -Command \"Set-Location 'C:\\\\Users\\\\jsaavedra\\\\Downloads\\\\claude\\\\landing-sj-hogar'; python '.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py' 'home cleaning service tapizado alfombra familiar trust professional' --design-system -p 'SJ Expertos Hogar' -f markdown 2>&1\")",
+      "Bash(cmd.exe /c \"where python 2>nul || where py 2>nul || echo NOT FOUND\")",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" create vite@latest . -- --template react)",
+      "Bash(powershell.exe -Command \"Set-Location 'C:\\\\Users\\\\jsaavedra\\\\Downloads\\\\claude\\\\landing-sj-hogar'; & 'C:\\\\Program Files\\\\nodejs\\\\node.exe' 'C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npx-cli.js' create-vite . --template react 2>&1\")",
+      "Bash(powershell.exe -Command \"Set-Location 'C:\\\\Users\\\\jsaavedra\\\\Downloads\\\\claude\\\\landing-sj-hogar'; & 'C:\\\\Program Files\\\\nodejs\\\\node.exe' 'C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npm-cli.js' install 2>&1\")",
+      "Bash(powershell.exe -Command ' *)",
+      "Bash(powershell.exe -Command \"python --version 2>&1\")",
+      "Bash(cmd.exe /c \"py --version 2>&1 && where py 2>&1\")",
+      "Bash(find \"/c/Program Files/Python\"* -name \"python.exe\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\jsaavedra\\\\Downloads\\\\claude\\\\landing-sj-hogar\\\\ftp-upload.ps1\")",
+      "Bash(cmd.exe /c \"curl --version 2>&1 | head -1\")",
+      "Bash(cmd.exe /c \"gh auth status 2>&1\")",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__find",
+      "mcp__Claude_in_Chrome__form_input",
+      "mcp__Claude_in_Chrome__read_page",
+      "mcp__Claude_in_Chrome__javascript_tool"
+    ]
+  }
+}
